@@ -24,6 +24,7 @@
 - git add <filename> - adds a file and its changes to staging.
 - git commit - commits any staged changes to the branch.
 	- -m - adds the message for the commit.
+- git log - display a quick commit history.
 
 
 
