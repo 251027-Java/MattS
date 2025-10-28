@@ -25,6 +25,10 @@
 - git commit - commits any staged changes to the branch.
 	- -m - adds the message for the commit.
 - git log - display a quick commit history.
+- git merge <branch> - merge the specified branch into the current branch
+- git pull origin - pull from the origin to the current branch
+- git push origin <branch> - push the specified branch to origin
+	- -u - set the upstream for the pushed branch
 
 
 
