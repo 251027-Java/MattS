@@ -18,3 +18,12 @@
 - ./ - Current Directory
 - ../ - Previous Directory
 
+## Git Notes
+- git init <path> - initialize a new git repository.
+- git status - display the status of any changes made to the branch.
+- git add <filename> - adds a file and its changes to staging.
+- git commit - commits any staged changes to the branch.
+	- -m - adds the message for the commit.
+
+
+
